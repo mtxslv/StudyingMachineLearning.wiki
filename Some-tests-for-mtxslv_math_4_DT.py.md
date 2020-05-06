@@ -84,3 +84,26 @@ len(vetor_booleano)
 ```
 falta_pouco
 ```
+
+Please, run these lines:
+```
+lista_features_coluna_1 = [[0],[0],[1],[1]]
+lista_features_coluna_2 = [[0],[1],[0],[1]]
+features_teste = np.concatenate((lista_features_coluna_1,lista_features_coluna_2), axis = 1)
+labels_teste = np.array([[1],[1],[0],[1]])
+
+a,b = get_subset(features_teste,labels_teste,0,1)
+```
+
+_a_ should give this:
+
+```
+array([[1, 0],
+       [1, 1]])
+```
+
+and _b_ this:
+```
+array([[0],
+       [1]])
+```
