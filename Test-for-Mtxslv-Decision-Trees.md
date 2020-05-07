@@ -29,9 +29,3 @@ In order to create the tree, run:
 arvore = MtxslvDecisionTrees()
 arvore.fit(features_teste, labels_teste, 0.05)
 ```
-
-The tree that will appear is:
-
- (A)---------0------------(leaf|1)
-       |___1__(B)----1----(leaf|1)
-                   |__0___(leaf|0)
