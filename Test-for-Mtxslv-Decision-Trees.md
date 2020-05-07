@@ -21,4 +21,17 @@ Notice is the same thing as:
 | 1 | 0 | 0 |
 | 1 | 1 | 1 |
 
-We can formulate the rule for _y_ as: ```y = A and B or not(A)```
+We can formulate the rule for _y_ as: ```y = A and B or not(A)```. The decision tree can be seen as a disjunction of conjunctions, so this boolean rule can, at least, _be represented_ by our hypothesis space.
+
+In order to create the tree, run:
+
+```
+arvore = MtxslvDecisionTrees()
+arvore.fit(features_teste, labels_teste, 0.05)
+```
+
+The tree that will appear is:
+
+ (A)---------0------------(leaf|1)
+       |___1__(B)----1----(leaf|1)
+                   |__0___(leaf|0)
