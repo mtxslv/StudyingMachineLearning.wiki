@@ -38,7 +38,7 @@ Query instance (Alice's logs) is:
 | 4 | 1 | 4 |
 | 6 | 1 | 5 |
 
-What we want to know (to predict) is Alice rate on movie 5. We can easily estimate this value using ```mtxslv_collab_filter()```. Let's define training and testing data:
+What we want to know (to predict) is Alice's rate on movie 5. We can easily estimate this value using ```mtxslv_collab_filter()```. Let's define training and testing data:
 
 ```python
 training_set_example = np.array([[1,2,1],[2,2,5],[3,2,4],[5,2,3],
